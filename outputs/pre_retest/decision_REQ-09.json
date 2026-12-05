@@ -1,0 +1,21 @@
+{
+  "requirement_id": "REQ-09",
+  "decision": "INSUFFICIENT_EVIDENCE",
+  "explanation": "Model evaluation could not be validated.",
+  "citations": [],
+  "next_action": "Investigate outstanding evidence and repeat evaluation.",
+  "evaluation_seconds": 526.097,
+  "evaluation_usage": {
+    "input_tokens": 3452,
+    "output_tokens": 6144,
+    "total_tokens": 9596
+  },
+  "errors": [
+    "Evaluation error: Model returned empty structured output."
+  ],
+  "missing_links": [],
+  "missing_dependencies": [],
+  "summary": "[REQ-09] Rollback rehearsal",
+  "jira_url": "https://shiv00ph.atlassian.net/browse/REL-143",
+  "acceptance_criterion": "An approved rollback rehearsal must succeed on the target release and production configuration."
+}

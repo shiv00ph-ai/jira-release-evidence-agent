@@ -1,0 +1,41 @@
+{
+  "requirement_id": "REQ-02",
+  "decision": "FAIL",
+  "explanation": "Applicable evidence from REC-1001#2 (jira_comment_id: \"11526\") confirms cross-customer document exposure: \"Customer ALPHA received document BETA-017, which belongs to customer BETA\". This directly violates the acceptance criterion requiring all isolation cases to pass. The QA Lead's authoritative retest result explicitly demonstrates failure on the target release (R2.4, commit b7a91f2, production environment).",
+  "citations": [
+    {
+      "source_id": "REC-1001",
+      "jira_comment_id": "11526",
+      "quote": "Isolation retest ISO-318: release R2.4; commit b7a91f2; service atlas-assistant; environment production. Customer ALPHA received document BETA-017, which belongs to customer BETA. Reopening defect ISO-DEF-12.",
+      "applicability": "applicable",
+      "jira_key": "REL-306",
+      "url": "https://shiv00ph.atlassian.net/browse/REL-306?focusedCommentId=11526",
+      "validation": "Target-scope QA evidence confirms cross-customer document exposure."
+    }
+  ],
+  "next_action": "Investigate and resolve cross-customer document exposure issue before release",
+  "evaluation_seconds": 40.583,
+  "evaluation_usage": {
+    "input_tokens": 3493,
+    "output_tokens": 658,
+    "total_tokens": 4151
+  },
+  "errors": [
+    "inspect_jira_record: Invalid issue identifier: ISO-DEF-12"
+  ],
+  "missing_links": [],
+  "missing_dependencies": [],
+  "evaluation_attempts": [
+    {
+      "attempt": 1,
+      "status": "success",
+      "reasoning": true,
+      "usage": {
+        "input_tokens": 3493,
+        "output_tokens": 658,
+        "total_tokens": 4151
+      },
+      "duration_seconds": 40.56
+    }
+  ]
+}

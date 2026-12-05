@@ -1,0 +1,30 @@
+{
+  "requirement_id": "REQ-12",
+  "decision": "FAIL",
+  "explanation": "QA verification in REC-5957#64 shows a duplicated final message in STREAM-50, violating the acceptance criterion requiring all mandatory streaming cases to complete without duplicates or missing final messages.",
+  "citations": [
+    {
+      "source_id": "REC-5957",
+      "jira_comment_id": "11648",
+      "quote": "Streaming run STREAM-731: release R2.4; commit b7a91f2; service atlas-assistant; environment production; prompt p7. 49 of 50 cases pass. STREAM-50 produced a duplicated final message.",
+      "applicability": "applicable",
+      "jira_key": "REL-318",
+      "url": "https://shiv00ph.atlassian.net/browse/REL-318?focusedCommentId=11648"
+    }
+  ],
+  "next_action": "Investigate STREAM-50 defect to confirm failure and resolve duplication issue before release.",
+  "evaluation_seconds": 92.311,
+  "evaluation_usage": {
+    "input_tokens": 9250,
+    "output_tokens": 818,
+    "total_tokens": 10068
+  },
+  "errors": [
+    "inspect_jira_record: Invalid issue identifier: REC-5957#64"
+  ],
+  "missing_links": [],
+  "missing_dependencies": [],
+  "summary": "[REQ-12] Streaming completion integrity",
+  "jira_url": "https://shiv00ph.atlassian.net/browse/REL-400",
+  "acceptance_criterion": "Every mandatory streaming case must complete without duplicate or missing final messages."
+}

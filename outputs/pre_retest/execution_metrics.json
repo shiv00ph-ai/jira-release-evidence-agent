@@ -1,0 +1,196 @@
+{
+  "provider": "Local Ollama",
+  "model": "qwen3:8b",
+  "execution_seconds": 1818.331,
+  "requirements_evaluated": 12,
+  "bootstrap_tool_calls": 3,
+  "investigation_tool_calls": 61,
+  "investigation_model_rounds": 71,
+  "usage": {
+    "input_tokens": 270329,
+    "output_tokens": 19009,
+    "total_tokens": 289338
+  },
+  "per_requirement": [
+    {
+      "requirement_id": "REQ-01",
+      "investigation_seconds": 40.694,
+      "investigation_usage": {
+        "input_tokens": 17671,
+        "output_tokens": 361,
+        "total_tokens": 18032
+      },
+      "evaluation_seconds": 38.671,
+      "evaluation_usage": {
+        "input_tokens": 3431,
+        "output_tokens": 677,
+        "total_tokens": 4108
+      }
+    },
+    {
+      "requirement_id": "REQ-02",
+      "investigation_seconds": 38.01,
+      "investigation_usage": {
+        "input_tokens": 16773,
+        "output_tokens": 416,
+        "total_tokens": 17189
+      },
+      "evaluation_seconds": 39.727,
+      "evaluation_usage": {
+        "input_tokens": 3493,
+        "output_tokens": 658,
+        "total_tokens": 4151
+      }
+    },
+    {
+      "requirement_id": "REQ-03",
+      "investigation_seconds": 44.835,
+      "investigation_usage": {
+        "input_tokens": 21001,
+        "output_tokens": 454,
+        "total_tokens": 21455
+      },
+      "evaluation_seconds": 74.797,
+      "evaluation_usage": {
+        "input_tokens": 3538,
+        "output_tokens": 978,
+        "total_tokens": 4516
+      }
+    },
+    {
+      "requirement_id": "REQ-04",
+      "investigation_seconds": 43.318,
+      "investigation_usage": {
+        "input_tokens": 23767,
+        "output_tokens": 174,
+        "total_tokens": 23941
+      },
+      "evaluation_seconds": 59.127,
+      "evaluation_usage": {
+        "input_tokens": 4971,
+        "output_tokens": 651,
+        "total_tokens": 5622
+      }
+    },
+    {
+      "requirement_id": "REQ-05",
+      "investigation_seconds": 59.905,
+      "investigation_usage": {
+        "input_tokens": 17947,
+        "output_tokens": 568,
+        "total_tokens": 18515
+      },
+      "evaluation_seconds": 99.412,
+      "evaluation_usage": {
+        "input_tokens": 3486,
+        "output_tokens": 1352,
+        "total_tokens": 4838
+      }
+    },
+    {
+      "requirement_id": "REQ-06",
+      "investigation_seconds": 43.918,
+      "investigation_usage": {
+        "input_tokens": 17721,
+        "output_tokens": 253,
+        "total_tokens": 17974
+      },
+      "evaluation_seconds": 51.534,
+      "evaluation_usage": {
+        "input_tokens": 3429,
+        "output_tokens": 588,
+        "total_tokens": 4017
+      }
+    },
+    {
+      "requirement_id": "REQ-07",
+      "investigation_seconds": 49.396,
+      "investigation_usage": {
+        "input_tokens": 18031,
+        "output_tokens": 385,
+        "total_tokens": 18416
+      },
+      "evaluation_seconds": 62.078,
+      "evaluation_usage": {
+        "input_tokens": 3509,
+        "output_tokens": 718,
+        "total_tokens": 4227
+      }
+    },
+    {
+      "requirement_id": "REQ-08",
+      "investigation_seconds": 52.26,
+      "investigation_usage": {
+        "input_tokens": 20053,
+        "output_tokens": 407,
+        "total_tokens": 20460
+      },
+      "evaluation_seconds": 54.458,
+      "evaluation_usage": {
+        "input_tokens": 3453,
+        "output_tokens": 643,
+        "total_tokens": 4096
+      }
+    },
+    {
+      "requirement_id": "REQ-09",
+      "investigation_seconds": 46.754,
+      "investigation_usage": {
+        "input_tokens": 12717,
+        "output_tokens": 407,
+        "total_tokens": 13124
+      },
+      "evaluation_seconds": 526.097,
+      "evaluation_usage": {
+        "input_tokens": 3452,
+        "output_tokens": 6144,
+        "total_tokens": 9596
+      }
+    },
+    {
+      "requirement_id": "REQ-10",
+      "investigation_seconds": 39.771,
+      "investigation_usage": {
+        "input_tokens": 8556,
+        "output_tokens": 310,
+        "total_tokens": 8866
+      },
+      "evaluation_seconds": 56.655,
+      "evaluation_usage": {
+        "input_tokens": 2701,
+        "output_tokens": 622,
+        "total_tokens": 3323
+      }
+    },
+    {
+      "requirement_id": "REQ-11",
+      "investigation_seconds": 51.401,
+      "investigation_usage": {
+        "input_tokens": 12707,
+        "output_tokens": 385,
+        "total_tokens": 13092
+      },
+      "evaluation_seconds": 82.947,
+      "evaluation_usage": {
+        "input_tokens": 3439,
+        "output_tokens": 860,
+        "total_tokens": 4299
+      }
+    },
+    {
+      "requirement_id": "REQ-12",
+      "investigation_seconds": 61.851,
+      "investigation_usage": {
+        "input_tokens": 35233,
+        "output_tokens": 180,
+        "total_tokens": 35413
+      },
+      "evaluation_seconds": 92.311,
+      "evaluation_usage": {
+        "input_tokens": 9250,
+        "output_tokens": 818,
+        "total_tokens": 10068
+      }
+    }
+  ]
+}

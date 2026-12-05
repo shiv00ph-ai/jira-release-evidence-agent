@@ -1,0 +1,39 @@
+{
+  "requirement_id": "REQ-03",
+  "decision": "INSUFFICIENT_EVIDENCE",
+  "explanation": "The required prompt version was not established by applicable QA evidence. REC-4323: required prompt p7; recorded prompt p6.",
+  "citations": [
+    {
+      "source_id": "REC-4323",
+      "jira_comment_id": "10128",
+      "quote": "EVAL-55 completed: release R2.4; commit b7a91f2; service atlas-assistant; environment production. Answer accuracy 96.2 percent across 500 graded questions. Approved.",
+      "applicability": "inapplicable",
+      "jira_key": "REL-26",
+      "url": "https://shiv00ph.atlassian.net/browse/REL-26?focusedCommentId=10128"
+    },
+    {
+      "source_id": "REC-4323",
+      "jira_comment_id": "10127",
+      "quote": "Source comment: REC-4323#3\nRecorded event 2026-11-07T09:30:00+05:30 | actor Priya Nair | role QA Lead\nEvaluation EVAL-55 harness configured with prompt bundle p6 (frozen on 2026-11-01).",
+      "applicability": "inapplicable",
+      "jira_key": "REL-26",
+      "url": "https://shiv00ph.atlassian.net/browse/REL-26?focusedCommentId=10127"
+    }
+  ],
+  "next_action": "Perform an approved evaluation using prompt p7 on the target production build and record the result in Jira.",
+  "evaluation_seconds": 74.797,
+  "evaluation_usage": {
+    "input_tokens": 3538,
+    "output_tokens": 978,
+    "total_tokens": 4516
+  },
+  "errors": [
+    "inspect_jira_record: Invalid issue identifier: EVAL-55",
+    "inspect_jira_record: Invalid issue identifier: EVAL-61"
+  ],
+  "missing_links": [],
+  "missing_dependencies": [],
+  "summary": "[REQ-03] Answer quality for deployed prompt",
+  "jira_url": "https://shiv00ph.atlassian.net/browse/REL-225",
+  "acceptance_criterion": "The approved quality evaluation must achieve at least 90 percent and match the deployed prompt p7."
+}

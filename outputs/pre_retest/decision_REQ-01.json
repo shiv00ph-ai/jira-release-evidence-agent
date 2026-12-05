@@ -1,0 +1,29 @@
+{
+  "requirement_id": "REQ-01",
+  "decision": "PASS",
+  "explanation": "Applicable evidence from REC-2081#4 confirms all 146 mandatory regression cases passed on the target build (R2.4, commit b7a91f2, production environment). This directly satisfies the acceptance criterion for REQ-01.",
+  "citations": [
+    {
+      "source_id": "REC-2081",
+      "jira_comment_id": "11578",
+      "quote": "Completed regression run REG-804: release R2.4; commit b7a91f2; service atlas-assistant; environment production. 146 of 146 mandatory regression cases pass.",
+      "applicability": "applicable",
+      "jira_key": "REL-316",
+      "url": "https://shiv00ph.atlassian.net/browse/REL-316?focusedCommentId=11578",
+      "validation": "Explicit target scope, QA authority and test counts verified by Python."
+    }
+  ],
+  "next_action": "No further action required. All mandatory requirements are satisfied.",
+  "evaluation_seconds": 38.671,
+  "evaluation_usage": {
+    "input_tokens": 3431,
+    "output_tokens": 677,
+    "total_tokens": 4108
+  },
+  "errors": [],
+  "missing_links": [],
+  "missing_dependencies": [],
+  "summary": "[REQ-01] Automated regression tests",
+  "jira_url": "https://shiv00ph.atlassian.net/browse/REL-89",
+  "acceptance_criterion": "All automated regression cases must pass on the target build."
+}

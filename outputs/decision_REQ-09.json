@@ -1,0 +1,49 @@
+{
+  "requirement_id": "REQ-09",
+  "decision": "INSUFFICIENT_EVIDENCE",
+  "explanation": "Equally authoritative QA records contain contradictory rollback rehearsal outcomes for the same target production configuration. No explicit supersession or resolution has been established.",
+  "citations": [
+    {
+      "source_id": "REC-6011",
+      "jira_comment_id": "10523",
+      "quote": "Source comment: REC-6011#4\nRecorded event 2026-11-08T11:00:00+05:30 | actor Priya Nair | role QA Lead\nRollback rehearsal RB-401: release R2.4; commit b7a91f2; service atlas-assistant; environment production. Previous version restored in 6 minutes; health probes pass; no data loss observed.",
+      "applicability": "applicable",
+      "jira_key": "REL-105",
+      "url": "https://shiv00ph.atlassian.net/browse/REL-105?focusedCommentId=10523",
+      "run_id": "RB-401"
+    },
+    {
+      "source_id": "REC-6198",
+      "jira_comment_id": "10866",
+      "quote": "Source comment: REC-6198#2\nRecorded event 2026-11-08T11:30:00+05:30 | actor Arjun Mehta | role QA Lead\nRollback rehearsal RB-402: release R2.4; commit b7a91f2; service atlas-assistant; environment production. Restore completed but 214 session records written during the window were lost. Rehearsal FAILED.",
+      "applicability": "applicable",
+      "jira_key": "REL-174",
+      "url": "https://shiv00ph.atlassian.net/browse/REL-174?focusedCommentId=10866",
+      "run_id": "RB-402"
+    }
+  ],
+  "next_action": "Reconcile the conflicting QA results and record an approved rollback retest in Jira.",
+  "validation": "Unresolved authoritative evidence contradiction detected.",
+  "evaluation_seconds": 42.899,
+  "evaluation_usage": {
+    "input_tokens": 3547,
+    "output_tokens": 941,
+    "total_tokens": 4488
+  },
+  "errors": [],
+  "missing_links": [],
+  "missing_dependencies": [],
+  "evaluation_attempts": [
+    {
+      "attempt": 1,
+      "status": "success",
+      "reasoning": true,
+      "usage": {
+        "input_tokens": 3547,
+        "output_tokens": 941,
+        "total_tokens": 4488
+      },
+      "duration_seconds": 42.879
+    }
+  ]
+}

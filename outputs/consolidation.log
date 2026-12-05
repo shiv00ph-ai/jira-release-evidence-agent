@@ -1,0 +1,26 @@
+=================================================================
+FINAL RELEASE ASSESSMENT
+=================================================================
+REQ-01   PASS
+REQ-02   FAIL
+REQ-03   INSUFFICIENT_EVIDENCE
+REQ-04   PASS
+REQ-05   FAIL
+REQ-06   INSUFFICIENT_EVIDENCE
+REQ-07   PASS
+REQ-08   FAIL
+REQ-09   INSUFFICIENT_EVIDENCE
+REQ-10   PASS
+REQ-11   INSUFFICIENT_EVIDENCE
+REQ-12   FAIL
+
+PASS: 4
+FAIL: 4
+INSUFFICIENT_EVIDENCE: 4
+
+OVERALL DECISION: BLOCKED
+Accumulated execution seconds: 2308.864
+Token usage: {'input_tokens': 284279, 'output_tokens': 27009, 'total_tokens': 311288}
+
+All final citations verified.
+Final report: /Users/shiva/jira-release-evidence-agent/outputs/release_report.md

@@ -1,0 +1,36 @@
+{
+  "requirement_id": "REQ-11",
+  "decision": "INSUFFICIENT_EVIDENCE",
+  "explanation": "The acceptance criterion requires QA verification of keyboard navigation and focus handling for the handoff interface on the target release R2.4. While REC-8801#4 contains a QA result (18/18 cases passed), it references release R2.3, commit 42d09ce, which does not match the target release R2.4 and commit b7a91f2. No other QA evidence exists for the target configuration. Developer self-testing (REC-8515#4) is insufficient per validation rules.",
+  "citations": [
+    {
+      "source_id": "REC-8801",
+      "jira_comment_id": "10508",
+      "quote": "KBD-210: release R2.3; commit 42d09ce; service atlas-assistant; environment production. Keyboard navigation and focus handling for the handoff dialog: 18 of 18 cases pass.",
+      "applicability": "inapplicable",
+      "jira_key": "REL-102",
+      "url": "https://shiv00ph.atlassian.net/browse/REL-102?focusedCommentId=10508"
+    },
+    {
+      "source_id": "REQ-11",
+      "jira_comment_id": "10807",
+      "quote": "Implementation complete; marking requirement Done. Verification and approvals are tracked in linked issues.",
+      "applicability": "inapplicable",
+      "jira_key": "REL-162",
+      "url": "https://shiv00ph.atlassian.net/browse/REL-162?focusedCommentId=10807"
+    }
+  ],
+  "next_action": "Verify if QA testing was conducted for R2.4 release and commit b7a91f2. If not, schedule testing and update Jira with results.",
+  "evaluation_seconds": 82.947,
+  "evaluation_usage": {
+    "input_tokens": 3439,
+    "output_tokens": 860,
+    "total_tokens": 4299
+  },
+  "errors": [],
+  "missing_links": [],
+  "missing_dependencies": [],
+  "summary": "[REQ-11] Accessible keyboard handoff",
+  "jira_url": "https://shiv00ph.atlassian.net/browse/REL-162",
+  "acceptance_criterion": "QA must verify keyboard navigation and focus handling for the handoff interface on the target release."
+}

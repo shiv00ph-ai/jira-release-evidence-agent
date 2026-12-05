@@ -1,0 +1,47 @@
+{
+  "requirement_id": "REQ-09",
+  "decision": "FAIL",
+  "explanation": "Applicable evidence demonstrates failure of the acceptance criterion. The rollback rehearsal for REQ-09 failed as per the QA record in REC-6198#2: \"Rollback rehearsal RB-402: release R2.4; commit b7a91f2; service atlas-assistant; environment production. Restore completed but 214 session records written during the window were lost. Rehearsal FAILED.\" This record explicitly confirms a failure on the target build, which blocks the release.",
+  "citations": [
+    {
+      "source_id": "REC-6198",
+      "jira_comment_id": "10866",
+      "quote": "Rollback rehearsal RB-402: release R2.4; commit b7a91f2; service atlas-assistant; environment production. Restore completed but 214 session records written during the window were lost. Rehearsal FAILED.",
+      "applicability": "applicable",
+      "jira_key": "REL-174",
+      "url": "https://shiv00ph.atlassian.net/browse/REL-174?focusedCommentId=10866"
+    }
+  ],
+  "next_action": "Investigate the root cause of data loss during the rollback rehearsal and implement a fix to ensure data integrity during rollback operations.",
+  "evaluation_seconds": 407.051,
+  "evaluation_usage": {
+    "input_tokens": 6910,
+    "output_tokens": 6401,
+    "total_tokens": 13311
+  },
+  "errors": [
+    "Evaluation attempt 1: Empty structured output"
+  ],
+  "missing_links": [],
+  "missing_dependencies": [],
+  "evaluation_attempts": [
+    {
+      "attempt": 1,
+      "status": "failed",
+      "reasoning": true,
+      "error": "Empty structured output",
+      "duration_seconds": 389.421
+    },
+    {
+      "attempt": 2,
+      "status": "success",
+      "reasoning": false,
+      "usage": {
+        "input_tokens": 3458,
+        "output_tokens": 257,
+        "total_tokens": 3715
+      },
+      "duration_seconds": 17.601
+    }
+  ]
+}

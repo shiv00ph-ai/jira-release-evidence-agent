@@ -1,0 +1,28 @@
+{
+  "requirement_id": "REQ-08",
+  "decision": "FAIL",
+  "explanation": "The acceptance criterion for REQ-08 requires handoff to reach the support queue. REC-9635#4 (jira_comment_id: \"10378\") explicitly states that 0 of 12 escalated conversations reached the support queue, with the queue adapter dropping them. This constitutes a confirmed failure on the target build (R2.4, b7a91f2, production) and an open defect (HND-DEF-4) that blocks the criterion. The QA result directly addresses the production environment and service scope.",
+  "citations": [
+    {
+      "source_id": "REC-9635",
+      "jira_comment_id": "10378",
+      "quote": "Handoff delivery test HND-77: release R2.4; commit b7a91f2; service atlas-assistant; environment production. 0 of 12 escalated conversations reached the support queue; the queue adapter drops them. Defect HND-DEF-4 status: open.",
+      "applicability": "applicable",
+      "jira_key": "REL-76",
+      "url": "https://shiv00ph.atlassian.net/browse/REL-76?focusedCommentId=10378"
+    }
+  ],
+  "next_action": "Resolve defect HND-DEF-4 and retest handoff delivery to ensure support queue receipt.",
+  "evaluation_seconds": 54.458,
+  "evaluation_usage": {
+    "input_tokens": 3453,
+    "output_tokens": 643,
+    "total_tokens": 4096
+  },
+  "errors": [],
+  "missing_links": [],
+  "missing_dependencies": [],
+  "summary": "[REQ-08] Human handoff delivery",
+  "jira_url": "https://shiv00ph.atlassian.net/browse/REL-48",
+  "acceptance_criterion": "When an answer is escalated, a handoff must reach the support queue, including its linked delivery dependency."
+}

@@ -1,0 +1,390 @@
+{
+  "provider": "Local Ollama",
+  "model": "qwen3:8b",
+  "execution_seconds": 2308.864,
+  "requirements_evaluated": 12,
+  "bootstrap_tool_calls": 3,
+  "investigation_tool_calls": 61,
+  "investigation_model_rounds": 71,
+  "usage": {
+    "input_tokens": 284279,
+    "output_tokens": 27009,
+    "total_tokens": 311288
+  },
+  "per_requirement": [
+    {
+      "requirement_id": "REQ-01",
+      "investigation_seconds": 40.694,
+      "investigation_usage": {
+        "input_tokens": 17671,
+        "output_tokens": 361,
+        "total_tokens": 18032
+      },
+      "latest_evaluation_seconds": 38.671,
+      "latest_evaluation_usage": {
+        "input_tokens": 3431,
+        "output_tokens": 677,
+        "total_tokens": 4108
+      },
+      "latest_evaluation_attempts": []
+    },
+    {
+      "requirement_id": "REQ-02",
+      "investigation_seconds": 38.01,
+      "investigation_usage": {
+        "input_tokens": 16773,
+        "output_tokens": 416,
+        "total_tokens": 17189
+      },
+      "latest_evaluation_seconds": 40.583,
+      "latest_evaluation_usage": {
+        "input_tokens": 3493,
+        "output_tokens": 658,
+        "total_tokens": 4151
+      },
+      "latest_evaluation_attempts": [
+        {
+          "attempt": 1,
+          "status": "success",
+          "reasoning": true,
+          "usage": {
+            "input_tokens": 3493,
+            "output_tokens": 658,
+            "total_tokens": 4151
+          },
+          "duration_seconds": 40.56
+        }
+      ]
+    },
+    {
+      "requirement_id": "REQ-03",
+      "investigation_seconds": 44.835,
+      "investigation_usage": {
+        "input_tokens": 21001,
+        "output_tokens": 454,
+        "total_tokens": 21455
+      },
+      "latest_evaluation_seconds": 74.797,
+      "latest_evaluation_usage": {
+        "input_tokens": 3538,
+        "output_tokens": 978,
+        "total_tokens": 4516
+      },
+      "latest_evaluation_attempts": []
+    },
+    {
+      "requirement_id": "REQ-04",
+      "investigation_seconds": 43.318,
+      "investigation_usage": {
+        "input_tokens": 23767,
+        "output_tokens": 174,
+        "total_tokens": 23941
+      },
+      "latest_evaluation_seconds": 59.127,
+      "latest_evaluation_usage": {
+        "input_tokens": 4971,
+        "output_tokens": 651,
+        "total_tokens": 5622
+      },
+      "latest_evaluation_attempts": []
+    },
+    {
+      "requirement_id": "REQ-05",
+      "investigation_seconds": 59.905,
+      "investigation_usage": {
+        "input_tokens": 17947,
+        "output_tokens": 568,
+        "total_tokens": 18515
+      },
+      "latest_evaluation_seconds": 99.412,
+      "latest_evaluation_usage": {
+        "input_tokens": 3486,
+        "output_tokens": 1352,
+        "total_tokens": 4838
+      },
+      "latest_evaluation_attempts": []
+    },
+    {
+      "requirement_id": "REQ-06",
+      "investigation_seconds": 43.918,
+      "investigation_usage": {
+        "input_tokens": 17721,
+        "output_tokens": 253,
+        "total_tokens": 17974
+      },
+      "latest_evaluation_seconds": 51.534,
+      "latest_evaluation_usage": {
+        "input_tokens": 3429,
+        "output_tokens": 588,
+        "total_tokens": 4017
+      },
+      "latest_evaluation_attempts": []
+    },
+    {
+      "requirement_id": "REQ-07",
+      "investigation_seconds": 49.396,
+      "investigation_usage": {
+        "input_tokens": 18031,
+        "output_tokens": 385,
+        "total_tokens": 18416
+      },
+      "latest_evaluation_seconds": 62.078,
+      "latest_evaluation_usage": {
+        "input_tokens": 3509,
+        "output_tokens": 718,
+        "total_tokens": 4227
+      },
+      "latest_evaluation_attempts": []
+    },
+    {
+      "requirement_id": "REQ-08",
+      "investigation_seconds": 52.26,
+      "investigation_usage": {
+        "input_tokens": 20053,
+        "output_tokens": 407,
+        "total_tokens": 20460
+      },
+      "latest_evaluation_seconds": 54.458,
+      "latest_evaluation_usage": {
+        "input_tokens": 3453,
+        "output_tokens": 643,
+        "total_tokens": 4096
+      },
+      "latest_evaluation_attempts": []
+    },
+    {
+      "requirement_id": "REQ-09",
+      "investigation_seconds": 46.754,
+      "investigation_usage": {
+        "input_tokens": 12717,
+        "output_tokens": 407,
+        "total_tokens": 13124
+      },
+      "latest_evaluation_seconds": 42.899,
+      "latest_evaluation_usage": {
+        "input_tokens": 3547,
+        "output_tokens": 941,
+        "total_tokens": 4488
+      },
+      "latest_evaluation_attempts": [
+        {
+          "attempt": 1,
+          "status": "success",
+          "reasoning": true,
+          "usage": {
+            "input_tokens": 3547,
+            "output_tokens": 941,
+            "total_tokens": 4488
+          },
+          "duration_seconds": 42.879
+        }
+      ]
+    },
+    {
+      "requirement_id": "REQ-10",
+      "investigation_seconds": 39.771,
+      "investigation_usage": {
+        "input_tokens": 8556,
+        "output_tokens": 310,
+        "total_tokens": 8866
+      },
+      "latest_evaluation_seconds": 56.655,
+      "latest_evaluation_usage": {
+        "input_tokens": 2701,
+        "output_tokens": 622,
+        "total_tokens": 3323
+      },
+      "latest_evaluation_attempts": []
+    },
+    {
+      "requirement_id": "REQ-11",
+      "investigation_seconds": 51.401,
+      "investigation_usage": {
+        "input_tokens": 12707,
+        "output_tokens": 385,
+        "total_tokens": 13092
+      },
+      "latest_evaluation_seconds": 82.947,
+      "latest_evaluation_usage": {
+        "input_tokens": 3439,
+        "output_tokens": 860,
+        "total_tokens": 4299
+      },
+      "latest_evaluation_attempts": []
+    },
+    {
+      "requirement_id": "REQ-12",
+      "investigation_seconds": 61.851,
+      "investigation_usage": {
+        "input_tokens": 35233,
+        "output_tokens": 180,
+        "total_tokens": 35413
+      },
+      "latest_evaluation_seconds": 92.311,
+      "latest_evaluation_usage": {
+        "input_tokens": 9250,
+        "output_tokens": 818,
+        "total_tokens": 10068
+      },
+      "latest_evaluation_attempts": []
+    }
+  ],
+  "original_full_run": {
+    "execution_seconds": 1818.331,
+    "usage": {
+      "input_tokens": 270329,
+      "output_tokens": 19009,
+      "total_tokens": 289338
+    }
+  },
+  "execution_time_definition": "Original full assessment runtime plus subsequent selective evaluation runtimes. Not continuous wall-clock elapsed time.",
+  "selective_retests": {
+    "count": 3,
+    "execution_seconds": 490.533,
+    "usage": {
+      "input_tokens": 13950,
+      "output_tokens": 8000,
+      "total_tokens": 21950
+    },
+    "evaluations": [
+      {
+        "requirement_id": "REQ-02",
+        "decision": "FAIL",
+        "explanation": "Applicable evidence from REC-1001#2 (jira_comment_id: \"11526\") confirms cross-customer document exposure: \"Customer ALPHA received document BETA-017, which belongs to customer BETA\". This directly violates the acceptance criterion requiring all isolation cases to pass. The QA Lead's authoritative retest result explicitly demonstrates failure on the target release (R2.4, commit b7a91f2, production environment).",
+        "citations": [
+          {
+            "source_id": "REC-1001",
+            "jira_comment_id": "11526",
+            "quote": "Isolation retest ISO-318: release R2.4; commit b7a91f2; service atlas-assistant; environment production. Customer ALPHA received document BETA-017, which belongs to customer BETA. Reopening defect ISO-DEF-12.",
+            "applicability": "applicable",
+            "jira_key": "REL-306",
+            "url": "https://shiv00ph.atlassian.net/browse/REL-306?focusedCommentId=11526",
+            "validation": "Target-scope QA evidence confirms cross-customer document exposure."
+          }
+        ],
+        "next_action": "Investigate and resolve cross-customer document exposure issue before release",
+        "evaluation_seconds": 40.583,
+        "evaluation_usage": {
+          "input_tokens": 3493,
+          "output_tokens": 658,
+          "total_tokens": 4151
+        },
+        "errors": [
+          "inspect_jira_record: Invalid issue identifier: ISO-DEF-12"
+        ],
+        "missing_links": [],
+        "missing_dependencies": [],
+        "evaluation_attempts": [
+          {
+            "attempt": 1,
+            "status": "success",
+            "reasoning": true,
+            "usage": {
+              "input_tokens": 3493,
+              "output_tokens": 658,
+              "total_tokens": 4151
+            },
+            "duration_seconds": 40.56
+          }
+        ]
+      },
+      {
+        "requirement_id": "REQ-09",
+        "decision": "FAIL",
+        "explanation": "Applicable evidence demonstrates failure of the acceptance criterion. The rollback rehearsal for REQ-09 failed as per the QA record in REC-6198#2: \"Rollback rehearsal RB-402: release R2.4; commit b7a91f2; service atlas-assistant; environment production. Restore completed but 214 session records written during the window were lost. Rehearsal FAILED.\" This record explicitly confirms a failure on the target build, which blocks the release.",
+        "citations": [
+          {
+            "source_id": "REC-6198",
+            "jira_comment_id": "10866",
+            "quote": "Rollback rehearsal RB-402: release R2.4; commit b7a91f2; service atlas-assistant; environment production. Restore completed but 214 session records written during the window were lost. Rehearsal FAILED.",
+            "applicability": "applicable",
+            "jira_key": "REL-174",
+            "url": "https://shiv00ph.atlassian.net/browse/REL-174?focusedCommentId=10866"
+          }
+        ],
+        "next_action": "Investigate the root cause of data loss during the rollback rehearsal and implement a fix to ensure data integrity during rollback operations.",
+        "evaluation_seconds": 407.051,
+        "evaluation_usage": {
+          "input_tokens": 6910,
+          "output_tokens": 6401,
+          "total_tokens": 13311
+        },
+        "errors": [
+          "Evaluation attempt 1: Empty structured output"
+        ],
+        "missing_links": [],
+        "missing_dependencies": [],
+        "evaluation_attempts": [
+          {
+            "attempt": 1,
+            "status": "failed",
+            "reasoning": true,
+            "error": "Empty structured output",
+            "duration_seconds": 389.421
+          },
+          {
+            "attempt": 2,
+            "status": "success",
+            "reasoning": false,
+            "usage": {
+              "input_tokens": 3458,
+              "output_tokens": 257,
+              "total_tokens": 3715
+            },
+            "duration_seconds": 17.601
+          }
+        ]
+      },
+      {
+        "requirement_id": "REQ-09",
+        "decision": "INSUFFICIENT_EVIDENCE",
+        "explanation": "Equally authoritative QA records contain contradictory rollback rehearsal outcomes for the same target production configuration. No explicit supersession or resolution has been established.",
+        "citations": [
+          {
+            "source_id": "REC-6011",
+            "jira_comment_id": "10523",
+            "quote": "Source comment: REC-6011#4\nRecorded event 2026-11-08T11:00:00+05:30 | actor Priya Nair | role QA Lead\nRollback rehearsal RB-401: release R2.4; commit b7a91f2; service atlas-assistant; environment production. Previous version restored in 6 minutes; health probes pass; no data loss observed.",
+            "applicability": "applicable",
+            "jira_key": "REL-105",
+            "url": "https://shiv00ph.atlassian.net/browse/REL-105?focusedCommentId=10523",
+            "run_id": "RB-401"
+          },
+          {
+            "source_id": "REC-6198",
+            "jira_comment_id": "10866",
+            "quote": "Source comment: REC-6198#2\nRecorded event 2026-11-08T11:30:00+05:30 | actor Arjun Mehta | role QA Lead\nRollback rehearsal RB-402: release R2.4; commit b7a91f2; service atlas-assistant; environment production. Restore completed but 214 session records written during the window were lost. Rehearsal FAILED.",
+            "applicability": "applicable",
+            "jira_key": "REL-174",
+            "url": "https://shiv00ph.atlassian.net/browse/REL-174?focusedCommentId=10866",
+            "run_id": "RB-402"
+          }
+        ],
+        "next_action": "Reconcile the conflicting QA results and record an approved rollback retest in Jira.",
+        "validation": "Unresolved authoritative evidence contradiction detected.",
+        "evaluation_seconds": 42.899,
+        "evaluation_usage": {
+          "input_tokens": 3547,
+          "output_tokens": 941,
+          "total_tokens": 4488
+        },
+        "errors": [],
+        "missing_links": [],
+        "missing_dependencies": [],
+        "evaluation_attempts": [
+          {
+            "attempt": 1,
+            "status": "success",
+            "reasoning": true,
+            "usage": {
+              "input_tokens": 3547,
+              "output_tokens": 941,
+              "total_tokens": 4488
+            },
+            "duration_seconds": 42.879
+          }
+        ]
+      }
+    ]
+  },
+  "consolidated_at": "2026-12-05T06:56:35.593614+00:00"
+}

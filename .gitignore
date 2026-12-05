@@ -1,0 +1,29 @@
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# macOS files
+.DS_Store
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Original assessment dataset
+inputs/dataset.json
+
+# Earlier development baseline
+outputs/baseline/

@@ -1,0 +1,28 @@
+{
+  "requirement_id": "REQ-06",
+  "decision": "INSUFFICIENT_EVIDENCE",
+  "explanation": "No applicable supporting evidence citation was established.",
+  "citations": [
+    {
+      "source_id": "REC-2828",
+      "jira_comment_id": "10897",
+      "quote": "Approved: release R2.4, commit b7a91f2, service atlas-assistant. Approval scope: staging. Production sign-off scheduled after the penetration-test window closes.",
+      "applicability": "inapplicable",
+      "jira_key": "REL-180",
+      "url": "https://shiv00ph.atlassian.net/browse/REL-180?focusedCommentId=10897"
+    }
+  ],
+  "next_action": "Retrieve authoritative verification.",
+  "evaluation_seconds": 51.534,
+  "evaluation_usage": {
+    "input_tokens": 3429,
+    "output_tokens": 588,
+    "total_tokens": 4017
+  },
+  "errors": [],
+  "missing_links": [],
+  "missing_dependencies": [],
+  "summary": "[REQ-06] Production security approval",
+  "jira_url": "https://shiv00ph.atlassian.net/browse/REL-73",
+  "acceptance_criterion": "Security Owner Asha Rao must explicitly approve this release and commit for production."
+}

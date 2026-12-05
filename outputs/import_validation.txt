@@ -1,0 +1,26 @@
+Verified 25/400 issues
+Verified 50/400 issues
+Verified 75/400 issues
+Verified 100/400 issues
+Verified 125/400 issues
+Verified 150/400 issues
+Verified 175/400 issues
+Verified 200/400 issues
+Verified 225/400 issues
+Verified 250/400 issues
+Verified 275/400 issues
+Verified 300/400 issues
+Verified 325/400 issues
+Verified 350/400 issues
+Verified 375/400 issues
+Verified 400/400 issues
+
+IMPORT INTEGRITY REPORT
+Expected issues: 400
+Actual issues: 400
+Expected comments: 2059
+Actual comments: 2059
+Expected relationships: 76
+Actual relationships: 76
+Errors: []
+VALIDATION: PASS

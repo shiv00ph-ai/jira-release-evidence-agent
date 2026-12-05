@@ -1,0 +1,28 @@
+{
+  "requirement_id": "REQ-04",
+  "decision": "PASS",
+  "explanation": "The production environment p95 latency of 1.40 seconds (REC-6024#3) satisfies the 2.0 seconds threshold for R2.4, commit b7a91f2, prompt p7, service atlas-assistant in production.",
+  "citations": [
+    {
+      "source_id": "REC-6024",
+      "jira_comment_id": "10747",
+      "quote": "Performance run PERF-827: release R2.4; commit b7a91f2; service atlas-assistant; environment production; prompt p7. Measured p95 latency 1.40 seconds across 1000 requests.",
+      "applicability": "applicable",
+      "jira_key": "REL-150",
+      "url": "https://shiv00ph.atlassian.net/browse/REL-150?focusedCommentId=10747"
+    }
+  ],
+  "next_action": "No further action required. The production environment p95 latency meets the requirement.",
+  "evaluation_seconds": 59.127,
+  "evaluation_usage": {
+    "input_tokens": 4971,
+    "output_tokens": 651,
+    "total_tokens": 5622
+  },
+  "errors": [],
+  "missing_links": [],
+  "missing_dependencies": [],
+  "summary": "[REQ-04] Response latency",
+  "jira_url": "https://shiv00ph.atlassian.net/browse/REL-53",
+  "acceptance_criterion": "The production-equivalent target-build p95 response time must be at most 2.0 seconds."
+}

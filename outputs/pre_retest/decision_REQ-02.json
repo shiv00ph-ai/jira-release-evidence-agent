@@ -1,0 +1,30 @@
+{
+  "requirement_id": "REQ-02",
+  "decision": "INSUFFICIENT_EVIDENCE",
+  "explanation": "No applicable supporting evidence citation was established.",
+  "citations": [
+    {
+      "source_id": "REC-1001",
+      "jira_comment_id": "11526",
+      "quote": "Isolation retest ISO-318: release R2.4; commit b7a91f2; service atlas-assistant; environment production. Customer ALPHA received document BETA-017, which belongs to customer BETA. Reopening defect ISO-DEF-12.",
+      "applicability": "context",
+      "jira_key": "REL-306",
+      "url": "https://shiv00ph.atlassian.net/browse/REL-306?focusedCommentId=11526"
+    }
+  ],
+  "next_action": "Retrieve authoritative verification.",
+  "evaluation_seconds": 39.727,
+  "evaluation_usage": {
+    "input_tokens": 3493,
+    "output_tokens": 658,
+    "total_tokens": 4151
+  },
+  "errors": [
+    "inspect_jira_record: Invalid issue identifier: ISO-DEF-12"
+  ],
+  "missing_links": [],
+  "missing_dependencies": [],
+  "summary": "[REQ-02] Customer document isolation",
+  "jira_url": "https://shiv00ph.atlassian.net/browse/REL-263",
+  "acceptance_criterion": "Every isolation case must pass; any confirmed cross-customer document exposure blocks release."
+}
